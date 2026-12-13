@@ -1,0 +1,18 @@
+From: security-alert@paypaI-support.example
+
+To: user@example.com
+
+Subject: URGENT! Your Account Will Be Suspended
+
+Dear Customer,
+
+We detected unusual activity in your account. Your account will be permanently suspended within 24 hours unless you verify your information immediately.
+
+Click the link below to restore your account:
+
+http://fake-paypal-security.example/verify
+
+Failure to verify your account may result in permanent account restriction.
+
+Thank you,
+Security Support Team
